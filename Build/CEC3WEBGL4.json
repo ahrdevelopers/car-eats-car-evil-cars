@@ -1,0 +1,12 @@
+{
+"companyName": "Smokoko",
+"productName": "CarEatsCar3",
+"dataUrl": "CEC3WEBGL4.data.unityweb",
+"wasmCodeUrl": "CEC3WEBGL4.wasm.code.unityweb",
+"wasmFrameworkUrl": "CEC3WEBGL4.wasm.framework.unityweb",
+"TOTAL_MEMORY": 268435456,
+"graphicsAPI": ["WebGL 2.0", "WebGL 1.0"],
+"webglContextAttributes": {"preserveDrawingBuffer": false},
+"splashScreenStyle": "Dark",
+"backgroundColor": "#231F20"
+}
